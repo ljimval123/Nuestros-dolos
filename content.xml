@@ -1,0 +1,1085 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>flux</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202605132302506DHUBK</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260513230250706WVE</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>¡NUESTROS ÍDOLOS!</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Ídolos e inspiraciones</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Lucía Jiménez Valle</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Los alumnos, en el área de Lengua Castellana y Literatura, van a investigar y hacer un texto biográfico sobre personas que les inspiren en su día a día.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>flux</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778706163940</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mp4jq3t0-vglo8t0f8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¡NUESTROS ÍDOLOS!</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¡NUESTROS ÍDOLOS!</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¡NUESTROS ÍDOLOS!</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>¡NUESTROS ÍDOLOS!</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp4jq3t1-2ncvaxjlj</odePageId>
+  <odeParentPageId>page-mp4jq3t0-vglo8t0f8</odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp4jq3t1-2ncvaxjlj</odePageId>
+      <odeBlockId>block-1778705832899-7qxh2q5jp</odeBlockId>
+      <blockName>Guía didáctica</blockName>
+      <iconName>collaborative</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp4jq3t1-2ncvaxjlj</odePageId>
+          <odeBlockId>block-1778705832899-7qxh2q5jp</odeBlockId>
+          <odeIdeviceId>idevice-1778705832895-lbt4levl4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La sección titulada <strong>Guía didáctica</strong> reúne de manera organizada y funcional todos los componentes necesarios para el adecuado desarrollo del proyecto en el contexto educativo, ofreciendo al profesorado una referencia clara para su puesta en práctica y asegurando la coherencia tanto metodológica como evaluativa de la propuesta.</p>
+<p>En primer término, esta página incorpora la presentación general y la descripción del proyecto desarrolladas en la Tarea 2.1, donde se expone el contexto de aplicación, las metas educativas planteadas y la intención pedagógica que fundamenta la propuesta. Del mismo modo, se incluye la información destinada al alumnado relativa a la protección de datos personales y a los derechos digitales, elaborada en la Tarea 2.3, favoreciendo el cumplimiento de la normativa vigente y promoviendo un uso responsable, seguro y consciente de los entornos y recursos digitales.</p>
+<p>Asimismo, la guía recoge la descripción del producto final que realizará el alumnado, correspondiente a la Tarea 4.1, detallando sus características principales, los requisitos establecidos y las evidencias de aprendizaje previstas. Igualmente, se integran las herramientas de curación de contenidos diseñadas en la Tarea 5.1, tanto la orientada al profesorado como la dirigida al alumnado, con la finalidad de facilitar la búsqueda, selección y organización de recursos digitales útiles para el desarrollo del proyecto.</p>
+<p>La organización temporal de las diferentes actuaciones queda reflejada mediante la línea temporal elaborada en la Tarea 7.1, en la que se secuencian de forma clara las actividades y tareas previstas a lo largo del proceso. Esta planificación se complementa con los criterios de evaluación asociados a cada una de las actividades, desarrollados en la Tarea 6.1, garantizando la vinculación entre las propuestas de aprendizaje y la evaluación competencial del alumnado.</p>
+<p>Finalmente, la guía incorpora los instrumentos de evaluación elaborados en la Tarea 8.1, permitiendo llevar a cabo una valoración objetiva, coherente y transparente conforme a los criterios establecidos. Además, este apartado podrá enriquecerse con orientaciones metodológicas, observaciones y recomendaciones didácticas que faciliten la adaptación del proyecto a diferentes realidades educativas, favoreciendo la coordinación entre el profesorado y contribuyendo a una implementación eficaz de la propuesta en el aula.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778705832895-lbt4levl4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La sección titulada <strong>Guía didáctica</strong> reúne de manera organizada y funcional todos los componentes necesarios para el adecuado desarrollo del proyecto en el contexto educativo, ofreciendo al profesorado una referencia clara para su puesta en práctica y asegurando la coherencia tanto metodológica como evaluativa de la propuesta.</p>\n<p>En primer término, esta página incorpora la presentación general y la descripción del proyecto desarrolladas en la Tarea 2.1, donde se expone el contexto de aplicación, las metas educativas planteadas y la intención pedagógica que fundamenta la propuesta. Del mismo modo, se incluye la información destinada al alumnado relativa a la protección de datos personales y a los derechos digitales, elaborada en la Tarea 2.3, favoreciendo el cumplimiento de la normativa vigente y promoviendo un uso responsable, seguro y consciente de los entornos y recursos digitales.</p>\n<p>Asimismo, la guía recoge la descripción del producto final que realizará el alumnado, correspondiente a la Tarea 4.1, detallando sus características principales, los requisitos establecidos y las evidencias de aprendizaje previstas. Igualmente, se integran las herramientas de curación de contenidos diseñadas en la Tarea 5.1, tanto la orientada al profesorado como la dirigida al alumnado, con la finalidad de facilitar la búsqueda, selección y organización de recursos digitales útiles para el desarrollo del proyecto.</p>\n<p>La organización temporal de las diferentes actuaciones queda reflejada mediante la línea temporal elaborada en la Tarea 7.1, en la que se secuencian de forma clara las actividades y tareas previstas a lo largo del proceso. Esta planificación se complementa con los criterios de evaluación asociados a cada una de las actividades, desarrollados en la Tarea 6.1, garantizando la vinculación entre las propuestas de aprendizaje y la evaluación competencial del alumnado.</p>\n<p>Finalmente, la guía incorpora los instrumentos de evaluación elaborados en la Tarea 8.1, permitiendo llevar a cabo una valoración objetiva, coherente y transparente conforme a los criterios establecidos. Además, este apartado podrá enriquecerse con orientaciones metodológicas, observaciones y recomendaciones didácticas que faciliten la adaptación del proyecto a diferentes realidades educativas, favoreciendo la coordinación entre el profesorado y contribuyendo a una implementación eficaz de la propuesta en el aula.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp4jq3t2-22q32li0k</odePageId>
+  <odeParentPageId>page-mp4jq3t0-vglo8t0f8</odeParentPageId>
+  <pageName>Presentación</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp4jq3t2-22q32li0k</odePageId>
+      <odeBlockId>block-1778703922755-ajdv7u2hr</odeBlockId>
+      <blockName>Presentación</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp4jq3t2-22q32li0k</odePageId>
+          <odeBlockId>block-1778703922755-ajdv7u2hr</odeBlockId>
+          <odeIdeviceId>idevice-1778703922752-dvnuirajo</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Bienvenidos a la presentación de la dirección periodística de vuestro centro. Hoy os invito a ver y apreciar este bonito enlace preparado para vosotros/as. Vuestra misión consistirá en investigar acerca de una persona que sea vuestro ídolo. Para ello, investigaremos sobre diferentes tipos de textos, vocabulario y gramática apropiados, y por supuesto, os daré pequeñas sugerencias para buscar y encontrar información importante y veraz.</p>
+<p>¿Estáis preparados? ¿A qué esperáis? 1, 2, 3... ¡A INVESTIGAR!</p>
+<p><a href="https://drive.google.com/file/d/1lBVAse58zYlH4en4-voV3L2QRqw-V61b/view?usp=sharing">https://drive.google.com/file/d/1lBVAse58zYlH4en4-voV3L2QRqw-V61b/view?usp=sharing</a></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778703922752-dvnuirajo","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Bienvenidos a la presentación de la dirección periodística de vuestro centro. Hoy os invito a ver y apreciar este bonito enlace preparado para vosotros/as. Vuestra misión consistirá en investigar acerca de una persona que sea vuestro ídolo. Para ello, investigaremos sobre diferentes tipos de textos, vocabulario y gramática apropiados, y por supuesto, os daré pequeñas sugerencias para buscar y encontrar información importante y veraz.</p>\n<p>¿Estáis preparados? ¿A qué esperáis? 1, 2, 3... ¡A INVESTIGAR!</p>\n<p><a href=\"https://drive.google.com/file/d/1lBVAse58zYlH4en4-voV3L2QRqw-V61b/view?usp=sharing\">https://drive.google.com/file/d/1lBVAse58zYlH4en4-voV3L2QRqw-V61b/view?usp=sharing</a></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp4jq3t3-yypxb6pcx</odePageId>
+  <odeParentPageId>page-mp4jq3t0-vglo8t0f8</odeParentPageId>
+  <pageName>Licencia y seguridad</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Licencia y seguridad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Licencia y seguridad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp4jq3t3-yypxb6pcx</odePageId>
+      <odeBlockId>block-1778703596115-h1qpxzy0p</odeBlockId>
+      <blockName>Licencia y seguridad</blockName>
+      <iconName>draw</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp4jq3t3-yypxb6pcx</odePageId>
+          <odeBlockId>block-1778703596115-h1qpxzy0p</odeBlockId>
+          <odeIdeviceId>idevice-1778703596111-ddl05x7za</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Periodistas, os aviso... ¡EXISTEN LADRONES CIBERNÉTICOS! Tened mucho cuidado con aquellas personas que quieren robar todo vuestro trabajo y vuestro esfuerzo. Pero no os preocupéis, que si hacen algo que no es legal, los guardias digitales van a perseguirlos.</p>
+<p>Fijaos en este enlace que os he adjuntado, porque aquí os explico perfectamente los iconos sobre autoría. Los autores de diferentes recursos tienen sus derechos. Respetadlos.</p>
+<p><a href="https://drive.google.com/file/d/1uM4iUOai8LvmztcSmO82mviNXuNLK_5v/view?usp=sharing">https://drive.google.com/file/d/1uM4iUOai8LvmztcSmO82mviNXuNLK_5v/view?usp=sharing</a></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778703596111-ddl05x7za","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Periodistas, os aviso... ¡EXISTEN LADRONES CIBERNÉTICOS! Tened mucho cuidado con aquellas personas que quieren robar todo vuestro trabajo y vuestro esfuerzo. Pero no os preocupéis, que si hacen algo que no es legal, los guardias digitales van a perseguirlos.</p>\n<p>Fijaos en este enlace que os he adjuntado, porque aquí os explico perfectamente los iconos sobre autoría. Los autores de diferentes recursos tienen sus derechos. Respetadlos.</p>\n<p><a href=\"https://drive.google.com/file/d/1uM4iUOai8LvmztcSmO82mviNXuNLK_5v/view?usp=sharing\">https://drive.google.com/file/d/1uM4iUOai8LvmztcSmO82mviNXuNLK_5v/view?usp=sharing</a></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp4jq3t4-yoet1ymgs</odePageId>
+  <odeParentPageId>page-mp4jq3t0-vglo8t0f8</odeParentPageId>
+  <pageName>Curación de contenidos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp4jq3t4-yoet1ymgs</odePageId>
+      <odeBlockId>block-1778703658351-7wegdwdmh</odeBlockId>
+      <blockName>Curación de contenidos</blockName>
+      <iconName>guide</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp4jq3t4-yoet1ymgs</odePageId>
+          <odeBlockId>block-1778703658351-7wegdwdmh</odeBlockId>
+          <odeIdeviceId>idevice-1778703658348-b70x34lkd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿Qué vamos a aprender?</p>
+<p>Pues chicos y chicas, profesionales todos/as, es hora de mostrar a qué nos vamos a dedicar. Para ello os presento dos enlaces diferentes, un Symbaloo y un Padlet para que veáis cada elemento, cada web y recurso para que os empapéis del uso del lenguaje que se nos viene encima. Todo es muy intuitivo y os va a ayudar y servirá como guía en este camino. Realizaremos lo que se llama "Clase invertida", donde ustedes seréis los protagonistas de estas tareas que vamos a realizar.</p>
+<p><a href="https://www.symbaloo.com/shared/AAAAARNDmY8AA41-5EaN3A==">https://www.symbaloo.com/shared/AAAAARNDmY8AA41-5EaN3A==</a></p>
+<p> <a href="https://padlet.com/ljimval123/lucia-jimenez-valle-curacion-de-contenidos-35px0v384wh7o75d">https://padlet.com/ljimval123/lucia-jimenez-valle-curacion-de-contenidos-35px0v384wh7o75d</a></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778703658348-b70x34lkd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿Qué vamos a aprender?</p>\n<p>Pues chicos y chicas, profesionales todos/as, es hora de mostrar a qué nos vamos a dedicar. Para ello os presento dos enlaces diferentes, un Symbaloo y un Padlet para que veáis cada elemento, cada web y recurso para que os empapéis del uso del lenguaje que se nos viene encima. Todo es muy intuitivo y os va a ayudar y servirá como guía en este camino. Realizaremos lo que se llama \"Clase invertida\", donde ustedes seréis los protagonistas de estas tareas que vamos a realizar.</p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAAARNDmY8AA41-5EaN3A==\">https://www.symbaloo.com/shared/AAAAARNDmY8AA41-5EaN3A==</a></p>\n<p> <a href=\"https://padlet.com/ljimval123/lucia-jimenez-valle-curacion-de-contenidos-35px0v384wh7o75d\">https://padlet.com/ljimval123/lucia-jimenez-valle-curacion-de-contenidos-35px0v384wh7o75d</a></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp4jq3t4-kj1qeipl8</odePageId>
+  <odeParentPageId>page-mp4jq3t0-vglo8t0f8</odeParentPageId>
+  <pageName>Línea temporal</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp4jq3t4-kj1qeipl8</odePageId>
+      <odeBlockId>block-1778703715115-dpdya5ssh</odeBlockId>
+      <blockName>Línea temporal</blockName>
+      <iconName>roadmap</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp4jq3t4-kj1qeipl8</odePageId>
+          <odeBlockId>block-1778703715115-dpdya5ssh</odeBlockId>
+          <odeIdeviceId>idevice-1778703715112-vnsn4vqhk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Un/una gran periodista sabe organizarse.</p>
+<p>Es por ello que en el siguiente enlace vais a ver cómo se estructura nuestra Situación de Aprendizaje. Veréis que haremos en cada sesión, cuántas sesiones ocuparán nuestras tareas, etc.</p>
+<p>Vuestra directiva de periodismo (la maestra) estará pendiente y atenta por si tenéis alguna duda o dificultad.</p>
+<p><a href="https://drive.google.com/file/d/1waXTLCozhQiFlGnq59gozE9uWJY9HpBR/view?usp=sharing">https://drive.google.com/file/d/1waXTLCozhQiFlGnq59gozE9uWJY9HpBR/view?usp=sharing</a></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778703715112-vnsn4vqhk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Un/una gran periodista sabe organizarse.</p>\n<p>Es por ello que en el siguiente enlace vais a ver cómo se estructura nuestra Situación de Aprendizaje. Veréis que haremos en cada sesión, cuántas sesiones ocuparán nuestras tareas, etc.</p>\n<p>Vuestra directiva de periodismo (la maestra) estará pendiente y atenta por si tenéis alguna duda o dificultad.</p>\n<p><a href=\"https://drive.google.com/file/d/1waXTLCozhQiFlGnq59gozE9uWJY9HpBR/view?usp=sharing\">https://drive.google.com/file/d/1waXTLCozhQiFlGnq59gozE9uWJY9HpBR/view?usp=sharing</a></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp4jq3t4-j8h4gcefu</odePageId>
+  <odeParentPageId>page-mp4jq3t0-vglo8t0f8</odeParentPageId>
+  <pageName>Evaluación (feedforward)</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación (feedforward)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación (feedforward)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp4jq3t4-j8h4gcefu</odePageId>
+      <odeBlockId>block-1778704687565-vaq6o05q4</odeBlockId>
+      <blockName>Evaluación</blockName>
+      <iconName>diary_alt</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp4jq3t4-j8h4gcefu</odePageId>
+          <odeBlockId>block-1778704687565-vaq6o05q4</odeBlockId>
+          <odeIdeviceId>idevice-1778704687563-7jt6ihkjj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Periodistas, vuestra investigación llega a su fin. Pero antes... os toca ser evaluados.</p>
+<p>Desde la dirección de periodismo queremos ver qué tal os ha ido y si vuestras tareas han sido satisfactorias. En los siguientes apartados sabréis qué instrumentos usaré y qué tareas serán evaluadas.</p>
+<p>¡ATENTOS Y ATENTAS...!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778704687563-7jt6ihkjj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Periodistas, vuestra investigación llega a su fin. Pero antes... os toca ser evaluados.</p>\n<p>Desde la dirección de periodismo queremos ver qué tal os ha ido y si vuestras tareas han sido satisfactorias. En los siguientes apartados sabréis qué instrumentos usaré y qué tareas serán evaluadas.</p>\n<p>¡ATENTOS Y ATENTAS...!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp4jq3t5-t586ycipt</odePageId>
+  <odeParentPageId>page-mp4jq3t4-j8h4gcefu</odeParentPageId>
+  <pageName>Tareas y criterios</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tareas y criterios</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tareas y criterios</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp4jq3t5-t586ycipt</odePageId>
+      <odeBlockId>block-1778703803320-35ucbn15s</odeBlockId>
+      <blockName>Tareas y criterios</blockName>
+      <iconName>diary</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp4jq3t5-t586ycipt</odePageId>
+          <odeBlockId>block-1778703803320-35ucbn15s</odeBlockId>
+          <odeIdeviceId>idevice-1778703803316-vobj7a7kx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿Conocéis vuestras obligaciones como periodistas? Aquí os las muestro. En el siguiente enlace os muestro las tareas fundamentales que tendréis que realizar como grandes profesionales en vuestro campo para investigar sobre personas influyentes en la sociedad y que son, a vuestro juicio, esos ídolos geniales. Incluso veréis qué criterios se evalúan, qué herramientas digitales usaréis, el número de alumnos por grupo y cuántas sesiones se usarán para cada tarea.</p>
+<p><a href="https://docs.google.com/document/d/1e_DK2kc6PmP5gmbeEgal05DhSY2d7irJN_vx__oIvaI/edit?usp=sharing">https://docs.google.com/document/d/1e_DK2kc6PmP5gmbeEgal05DhSY2d7irJN_vx__oIvaI/edit?usp=sharing</a></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778703803316-vobj7a7kx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿Conocéis vuestras obligaciones como periodistas? Aquí os las muestro. En el siguiente enlace os muestro las tareas fundamentales que tendréis que realizar como grandes profesionales en vuestro campo para investigar sobre personas influyentes en la sociedad y que son, a vuestro juicio, esos ídolos geniales. Incluso veréis qué criterios se evalúan, qué herramientas digitales usaréis, el número de alumnos por grupo y cuántas sesiones se usarán para cada tarea.</p>\n<p><a href=\"https://docs.google.com/document/d/1e_DK2kc6PmP5gmbeEgal05DhSY2d7irJN_vx__oIvaI/edit?usp=sharing\">https://docs.google.com/document/d/1e_DK2kc6PmP5gmbeEgal05DhSY2d7irJN_vx__oIvaI/edit?usp=sharing</a></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp4jq3t6-91bjc1oqj</odePageId>
+  <odeParentPageId>page-mp4jq3t4-j8h4gcefu</odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp4jq3t6-91bjc1oqj</odePageId>
+      <odeBlockId>block-1778703848814-mey1dstqv</odeBlockId>
+      <blockName>Instrumentos de evaluación</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp4jq3t6-91bjc1oqj</odePageId>
+          <odeBlockId>block-1778703848814-mey1dstqv</odeBlockId>
+          <odeIdeviceId>idevice-1778703848812-wpcifrxub</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Pequeños/as periodistas, por último, he de decir que sois unos privilegiados/as. ¡VAIS A SABER CÓMO OS VOY A EVALUAR! Exacto, en este enlace que os dejo por aquí veréis cómo voy a tener en cuenta vuestro trabajo final. Tenéis que prestar mucha atención, ya que os muestro algunos ejemplos de los instrumentos de evaluación que voy a usar (a saber, una rúbrica con diversos apartados y una lista de cotejo para controlar que todo está correcto).</p>
+<p><a href="https://drive.google.com/file/d/1x6NXTihxtvwT5h-hkuItNHgMHmJR8Jc1/view?usp=sharing">https://drive.google.com/file/d/1x6NXTihxtvwT5h-hkuItNHgMHmJR8Jc1/view?usp=sharing</a></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778703848812-wpcifrxub","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Pequeños/as periodistas, por último, he de decir que sois unos privilegiados/as. ¡VAIS A SABER CÓMO OS VOY A EVALUAR! Exacto, en este enlace que os dejo por aquí veréis cómo voy a tener en cuenta vuestro trabajo final. Tenéis que prestar mucha atención, ya que os muestro algunos ejemplos de los instrumentos de evaluación que voy a usar (a saber, una rúbrica con diversos apartados y una lista de cotejo para controlar que todo está correcto).</p>\n<p><a href=\"https://drive.google.com/file/d/1x6NXTihxtvwT5h-hkuItNHgMHmJR8Jc1/view?usp=sharing\">https://drive.google.com/file/d/1x6NXTihxtvwT5h-hkuItNHgMHmJR8Jc1/view?usp=sharing</a></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp4jq3t6-48bptmz64</odePageId>
+  <odeParentPageId>page-mp4jq3t0-vglo8t0f8</odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp4jq3t6-48bptmz64</odePageId>
+      <odeBlockId>block-1778704170822-9mvby35sz</odeBlockId>
+      <blockName>Créditos</blockName>
+      <iconName>passport</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp4jq3t6-48bptmz64</odePageId>
+          <odeBlockId>block-1778704170822-9mvby35sz</odeBlockId>
+          <odeIdeviceId>idevice-1778704170819-5jqvmhby2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Créditos:</strong></p>
+<p>Autor: Lucía Jiménez Valle.</p>
+<p>Centro educativo: C.E.I.P. Josefa Gavala (Lebrija).</p>
+<p>Asignatura: Lengua Castellana y Literatura.</p>
+<p>Curso: 4º Educación Primaria.</p>
+<p>Fecha: 13/5/2026.</p>
+<p>Descripción del recurso: recurso educativo creado para trabajar vocabulario y texto de tipología biográfica. De esta manera, los alumnos van a investigar sobre personas influyentes en la sociedad y que además sean una inspiración e ídolos/as para ellos.</p>
+<p>Licencia: Creative Commons BY-NC-SA 4.0</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778704170819-5jqvmhby2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Créditos:</strong></p>\n<p>Autor: Lucía Jiménez Valle.</p>\n<p>Centro educativo: C.E.I.P. Josefa Gavala (Lebrija).</p>\n<p>Asignatura: Lengua Castellana y Literatura.</p>\n<p>Curso: 4º Educación Primaria.</p>\n<p>Fecha: 13/5/2026.</p>\n<p>Descripción del recurso: recurso educativo creado para trabajar vocabulario y texto de tipología biográfica. De esta manera, los alumnos van a investigar sobre personas influyentes en la sociedad y que además sean una inspiración e ídolos/as para ellos.</p>\n<p>Licencia: Creative Commons BY-NC-SA 4.0</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mp4jq3t6-48bptmz64</odePageId>
+      <odeBlockId>block-1778705907611-vo03os40k</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp4jq3t6-48bptmz64</odePageId>
+          <odeBlockId>block-1778705907611-vo03os40k</odeBlockId>
+          <odeIdeviceId>idevice-1778705907610-4cy29tsfo</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">¡NUESTROS ÍDOLOS!</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Los alumnos, en el área de Lengua Castellana y Literatura, van a investigar y hacer un texto biográfico sobre personas que les inspiren en su día a día.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Lucía Jiménez Valle</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
